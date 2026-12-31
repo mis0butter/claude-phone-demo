@@ -4,9 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two-Body Orbit Plotter</title>
+<meta name="claude:search" content="An animated two-body orbit plotter for Earth satellites. Choose a LEO, GTO or Molniya orbit, play or scrub through one period, and read the altitude and speed. A table compares altitudes, periods and energy drift.">
 <style>
-:root{color-scheme:light dark;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--series:#257de0}
-@media (prefers-color-scheme:dark){:root{--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--series:#338ced}}
+:root{color-scheme:light dark;--page:light-dark(#f9f9f9,#0b0b0b);--surface:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--ink2:light-dark(#666,#9c9c9c);--grid:light-dark(#e7e7e7,#303030);--axis:light-dark(#c2c2c2,#474747);--series:light-dark(#257de0,#338ced)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:760px;margin:auto;padding:24px 16px 40px}
